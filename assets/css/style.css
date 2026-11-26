@@ -328,6 +328,13 @@ nav a[aria-current="page"] {
     color: var(--primary-purple);
 }
 
+/* A button in a page's text (pocketsword.html: "See everything PocketSword does") */
+.legal a.btn-cta {
+    display: inline-block;
+    color: #ffffff;
+    margin: 0.5rem 0;
+}
+
 /* Contact form */
 .contact-form {
     margin-top: 1.5rem;
