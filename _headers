@@ -1,0 +1,16 @@
+# Cloudflare Pages: how long browsers may keep each kind of file. Pages always revalidates by default, which on a slow link means
+# a round trip per file on every page. The pages themselves keep that default, so text changes show at once.
+
+# The font never changes under this name (a new version gets a new name).
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Images: a week, then used while a fresh copy is fetched. A changed image should get a new name.
+/assets/img/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
+
+# Style sheet and scripts: an hour, then used while a fresh copy is fetched, so a change shows by the next visit.
+/assets/css/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=604800
+/assets/js/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=604800
