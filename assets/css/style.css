@@ -19,7 +19,6 @@ header { view-transition-name: site-header; }
 :root {
     --primary-purple: #874DCE;
     --primary-purple-dark: #6E3AB0;
-    --pocketsword-blue: #0064F7;
     --slate-gray: #536872;
     --dark-bg: #1a1a1a;
     --light-bg: #fdfdfd;
@@ -228,7 +227,7 @@ nav a[aria-current="page"] {
 }
 
 .legal .app-heading h1 {
-    color: var(--pocketsword-blue);
+    color: var(--primary-purple);
     margin-bottom: 0.2rem;
 }
 
